@@ -1,25 +1,23 @@
-# Macro commands available in apxs simulation
-
-## Atmosphere changes
+# Atmosphere changes
 
 ```
 /apxs/atmo <atmosphereName> <pressure>
 ```
 
-### Available atmospheres:
+## Available atmospheres:
 - Mars
 - Air
 - Vacuum
 - CO2
 
-### Pressure details
+## Pressure details
 Pressure values should be in `mbar`. The pressure of Mars and Vacuum can not be altered, therefore any pressure can be put when selecting those. We recommend 0 for clarity. 
 
 The pressure values are only supported as a decimal or integer. Scientific format is not supported.
 
-## Disk sources
+# Disk sources
 
-### Creating sources
+## Creating sources
 ```
 /apxs/createMultipleSources <Number>
 ```
@@ -28,7 +26,7 @@ This macro creates a Number of disk sources of predefined geometry and distance 
 
 Example of 4 sources added. (insert an image of 4 sources)
 
-### Setting the material
+## Setting the material
 ```
 /apxs/sourceMaterialAndName <Material> <SourceName>
 ```
@@ -39,14 +37,14 @@ This macro set the material of a disk sources provided. Example use:
 /apxs/sourceMaterialAndName G4_Cd DiskPV_2
 ```
 
-### Choosing the active source
+## Choosing the active source
 ```
 /apxs/activeVolume <Disk Volume>
 ```
 
 Selects with of the disks is irradiating at the moment. Each disk is simulated independently from others, rather than in parallel. 
 
-## Target
+# Target
 
 ```
 /apxs/targetMaterial <Material> 
