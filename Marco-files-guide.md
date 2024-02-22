@@ -34,7 +34,7 @@ Example of 4 sources added. (insert an image of 4 sources)
 This macro set the material of a disk sources provided. Example use:
 
 ```
-/apxs/sourceMaterialAndName G4_Cd DiskPV_2
+/apxs/sourceMaterialAndName Cd109 DiskPV_2
 ```
 
 ## Choosing the active source
